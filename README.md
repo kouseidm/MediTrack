@@ -2,7 +2,7 @@
 
 **MediTrack** es un sistema de escritorio (C# y Windows Forms) para controlar la asistencia del personal de una clínica. Registra ingresos y salidas, calcula tardanzas, gestiona justificaciones y genera reportes para Recursos Humanos.
 
-> Versión 2 – Hito 02.
+> Versión v3 – TRABAJO FINAL.
 
 ## Integrantes del proyecto
 - Huamán Flores, Alexis Miguel
