@@ -4,7 +4,7 @@
   <edmx:Runtime>
     <!-- SSDL content -->
     <edmx:StorageModels>
-      <Schema Namespace="dbMediTrackModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+    <Schema Namespace="dbMediTrackModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
         <EntityType Name="Area">
           <Key>
             <PropertyRef Name="Id" />
@@ -42,6 +42,7 @@
           <Property Name="IdArea" Type="int" Nullable="false" />
           <Property Name="IdTurno" Type="int" Nullable="false" />
           <Property Name="Codigo" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Dni" Type="nvarchar" MaxLength="8" Nullable="false" />
           <Property Name="Nombres" Type="nvarchar" MaxLength="50" Nullable="false" />
           <Property Name="Apellidos" Type="nvarchar" MaxLength="50" Nullable="false" />
           <Property Name="Usuario" Type="nvarchar" MaxLength="50" Nullable="false" />
@@ -158,8 +159,7 @@
             <End Role="Personal" EntitySet="Personal" />
           </AssociationSet>
         </EntityContainer>
-      </Schema>
-    </edmx:StorageModels>
+      </Schema></edmx:StorageModels>
     <!-- CSDL content -->
     <edmx:ConceptualModels>
       <Schema Namespace="dbMediTrackModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
@@ -215,6 +215,7 @@
           <NavigationProperty Name="Area" Relationship="Self.FK_Area_TO_Personal" FromRole="Personal" ToRole="Area" />
           <NavigationProperty Name="RegistroAsistencia" Relationship="Self.FK_Personal_TO_RegistroAsistencia" FromRole="Personal" ToRole="RegistroAsistencia" />
           <NavigationProperty Name="Turno" Relationship="Self.FK_Turno_TO_Personal" FromRole="Personal" ToRole="Turno" />
+          <Property Name="Dni" Type="String" Nullable="false" MaxLength="8" FixedLength="false" Unicode="true" />
         </EntityType>
         <EntityType Name="RegistroAsistencia">
           <Key>
@@ -364,6 +365,7 @@
           <EntitySetMapping Name="Personal">
             <EntityTypeMapping TypeName="dbMediTrackModel.Personal">
               <MappingFragment StoreEntitySet="Personal">
+                <ScalarProperty Name="Dni" ColumnName="Dni" />
                 <ScalarProperty Name="Id" ColumnName="Id" />
                 <ScalarProperty Name="IdArea" ColumnName="IdArea" />
                 <ScalarProperty Name="IdTurno" ColumnName="IdTurno" />

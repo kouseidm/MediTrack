@@ -47,10 +47,12 @@ namespace Presentacion
                 Id = p.Id,
                 Codigo = p.Codigo,
                 Nombre = UI.NombreCompleto(p),
+                Dni = p.Dni,
                 Usuario = p.Usuario,
                 Rol = p.Rol,
                 Area = areas.Find(a => a.Id == p.IdArea)?.Nombre,
                 Turno = turnos.Find(t => t.Id == p.IdTurno)?.Nombre,
+                FechaCreacion = UI.FechaHora(p.FechaCreacion),
                 Activo = p.Activo ? "Sí" : "No"
             }).ToList();
         }
@@ -62,6 +64,7 @@ namespace Presentacion
             if (p == null) return;
 
             txtCodigo.Text = p.Codigo;
+            tbDni.Text = p.Dni;
             txtNombres.Text = p.Nombres;
             txtApellidos.Text = p.Apellidos;
             txtUsuario.Text = p.Usuario;
@@ -113,6 +116,7 @@ namespace Presentacion
         private void LeerFormulario(Personal p)
         {
             p.Codigo = txtCodigo.Text.Trim();
+            p.Dni = tbDni.Text.Trim();
             p.Nombres = txtNombres.Text.Trim();
             p.Apellidos = txtApellidos.Text.Trim();
             p.Usuario = txtUsuario.Text.Trim();

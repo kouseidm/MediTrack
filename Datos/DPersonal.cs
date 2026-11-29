@@ -101,6 +101,7 @@ namespace Datos
                 }
 
                 actual.Codigo = personal.Codigo;
+                actual.Dni = personal.Dni;
                 actual.Nombres = personal.Nombres;
                 actual.Apellidos = personal.Apellidos;
                 actual.Usuario = personal.Usuario;

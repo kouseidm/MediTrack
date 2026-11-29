@@ -4,7 +4,7 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="c370add55a2844bcabba3d66c5b26127" Name="Diagram1" ZoomLevel="72">
+      <Diagram DiagramId="c370add55a2844bcabba3d66c5b26127" Name="Diagram1" ZoomLevel="142">
         <EntityTypeShape EntityType="dbMediTrackModel.Area" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
         <EntityTypeShape EntityType="dbMediTrackModel.Justificacion" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
         <EntityTypeShape EntityType="dbMediTrackModel.Personal" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />

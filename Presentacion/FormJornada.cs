@@ -48,22 +48,56 @@ namespace Presentacion
 
         private void CargarPersonal()
         {
-            List<Opcion> opciones = new List<Opcion>
+            var todas = new List<Opcion>
             {
                 new Opcion { Id = 0, Texto = "Seleccione un trabajador (opcional)" }
             };
 
-            opciones.AddRange(negPersonal.ObtenerTodos()
+            todas.AddRange(negPersonal.ObtenerTodos()
                 .Where(p => p.Activo)
-                .OrderBy(p => p.Apellidos)
-                .ThenBy(p => p.Nombres)
+                .OrderBy(p => p.Nombres)
                 .Select(p => new Opcion
                 {
                     Id = p.Id,
-                    Texto = p.Codigo + " - " + UI.NombreCompleto(p)
+                    Texto = p.Codigo + " - " + p.Dni + " - " + UI.NombreCompleto(p)
                 }));
 
-            UI.CargarCombo(cmbPersonal, opciones);
+            UI.CargarCombo(cmbPersonal, todas);
+
+            cmbPersonal.DropDownStyle = ComboBoxStyle.DropDown;
+            cmbPersonal.AutoCompleteMode = AutoCompleteMode.None;
+
+            bool filtrando = false;
+
+            cmbPersonal.TextChanged += (s, e) =>
+            {
+                if (filtrando) return;
+
+                string texto = cmbPersonal.Text;     
+                string busqueda = texto.ToLower();  
+
+      
+                if (cmbPersonal.SelectedItem is Opcion elegido && elegido.Texto == texto)
+                    return;
+
+                filtrando = true;
+
+                List<Opcion> filtradas = todas
+                    .Where(o => o.Id == 0 || o.Texto.ToLower().Contains(busqueda))
+                    .ToList();
+
+                cmbPersonal.DataSource = filtradas;
+
+                cmbPersonal.SelectedIndex = -1;
+                cmbPersonal.Text = texto;
+                cmbPersonal.SelectionStart = texto.Length;
+                cmbPersonal.SelectionLength = 0;
+
+                cmbPersonal.DroppedDown = filtradas.Count > 1;
+                Cursor.Current = Cursors.Default;
+
+                filtrando = false;
+            };
         }
 
         private void CargarGrid()

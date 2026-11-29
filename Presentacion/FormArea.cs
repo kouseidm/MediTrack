@@ -38,6 +38,7 @@ namespace Presentacion
                 Id = a.Id,
                 Nombre = a.Nombre,
                 Descripcion = a.Descripcion,
+                FechaCreacion = UI.FechaHora(a.FechaCreacion),
                 Estado = a.Activo ? "Activa" : "Inactiva"
             }).ToList();
         }
