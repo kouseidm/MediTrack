@@ -36,7 +36,7 @@ namespace Presentacion
 
             opciones.AddRange(negArea.ObtenerTodos()
                 .Where(a => a.Activo)
-                .OrderBy(a => a.Nombre)
+                .OrderBy(a => a.Id)
                 .Select(a => new Opcion
                 {
                     Id = a.Id,
@@ -55,7 +55,7 @@ namespace Presentacion
 
             todas.AddRange(negPersonal.ObtenerTodos()
                 .Where(p => p.Activo)
-                .OrderBy(p => p.Nombres)
+                .OrderBy(p => p.Id)
                 .Select(p => new Opcion
                 {
                     Id = p.Id,
