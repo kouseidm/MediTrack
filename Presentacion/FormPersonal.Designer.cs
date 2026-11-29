@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
@@ -71,6 +71,8 @@
             this.btnVerTodo = new System.Windows.Forms.Button();
             this.btnDesactivados = new System.Windows.Forms.Button();
             this.btnActivos = new System.Windows.Forms.Button();
+            this.label6 = new System.Windows.Forms.Label();
+            this.tbDni = new System.Windows.Forms.TextBox();
             this.groupBox1.SuspendLayout();
             this.gbDatos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.grid)).BeginInit();
@@ -86,9 +88,11 @@
             this.groupBox1.Controls.Add(this.lblCreadoEl);
             this.groupBox1.Controls.Add(this.lblActualizadoPor);
             this.groupBox1.Controls.Add(this.lblActualizadoEl);
-            this.groupBox1.Location = new System.Drawing.Point(700, 227);
+            this.groupBox1.Location = new System.Drawing.Point(933, 279);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(495, 85);
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox1.Size = new System.Drawing.Size(660, 105);
             this.groupBox1.TabIndex = 29;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "AUDITORIA";
@@ -96,36 +100,40 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(240, 48);
+            this.label4.Location = new System.Drawing.Point(320, 59);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(73, 13);
+            this.label4.Size = new System.Drawing.Size(91, 16);
             this.label4.TabIndex = 19;
             this.label4.Text = "Actualizado el";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(240, 19);
+            this.label5.Location = new System.Drawing.Point(320, 23);
+            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(83, 13);
+            this.label5.Size = new System.Drawing.Size(103, 16);
             this.label5.TabIndex = 18;
             this.label5.Text = "Actualizado por:";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(15, 49);
+            this.label3.Location = new System.Drawing.Point(20, 60);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(52, 13);
+            this.label3.Size = new System.Drawing.Size(66, 16);
             this.label3.TabIndex = 17;
             this.label3.Text = "Creado el";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(15, 20);
+            this.label2.Location = new System.Drawing.Point(20, 25);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(62, 13);
+            this.label2.Size = new System.Drawing.Size(78, 16);
             this.label2.TabIndex = 16;
             this.label2.Text = "Creado por:";
             // 
@@ -133,7 +141,8 @@
             // 
             this.lblCreadoPor.AutoSize = true;
             this.lblCreadoPor.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCreadoPor.Location = new System.Drawing.Point(100, 20);
+            this.lblCreadoPor.Location = new System.Drawing.Point(133, 25);
+            this.lblCreadoPor.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCreadoPor.Name = "lblCreadoPor";
             this.lblCreadoPor.Size = new System.Drawing.Size(13, 17);
             this.lblCreadoPor.TabIndex = 30;
@@ -143,7 +152,8 @@
             // 
             this.lblCreadoEl.AutoSize = true;
             this.lblCreadoEl.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCreadoEl.Location = new System.Drawing.Point(85, 49);
+            this.lblCreadoEl.Location = new System.Drawing.Point(113, 60);
+            this.lblCreadoEl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCreadoEl.Name = "lblCreadoEl";
             this.lblCreadoEl.Size = new System.Drawing.Size(13, 17);
             this.lblCreadoEl.TabIndex = 31;
@@ -153,7 +163,8 @@
             // 
             this.lblActualizadoPor.AutoSize = true;
             this.lblActualizadoPor.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblActualizadoPor.Location = new System.Drawing.Point(347, 19);
+            this.lblActualizadoPor.Location = new System.Drawing.Point(463, 23);
+            this.lblActualizadoPor.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblActualizadoPor.Name = "lblActualizadoPor";
             this.lblActualizadoPor.Size = new System.Drawing.Size(13, 17);
             this.lblActualizadoPor.TabIndex = 32;
@@ -163,7 +174,8 @@
             // 
             this.lblActualizadoEl.AutoSize = true;
             this.lblActualizadoEl.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblActualizadoEl.Location = new System.Drawing.Point(335, 48);
+            this.lblActualizadoEl.Location = new System.Drawing.Point(447, 59);
+            this.lblActualizadoEl.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblActualizadoEl.Name = "lblActualizadoEl";
             this.lblActualizadoEl.Size = new System.Drawing.Size(13, 17);
             this.lblActualizadoEl.TabIndex = 33;
@@ -175,7 +187,8 @@
             this.label1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.label1.Font = new System.Drawing.Font("Nirmala UI", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label1.Location = new System.Drawing.Point(389, 9);
+            this.label1.Location = new System.Drawing.Point(519, 11);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(437, 50);
             this.label1.TabIndex = 28;
@@ -183,6 +196,8 @@
             // 
             // gbDatos
             // 
+            this.gbDatos.Controls.Add(this.tbDni);
+            this.gbDatos.Controls.Add(this.label6);
             this.gbDatos.Controls.Add(this.lblCodigo);
             this.gbDatos.Controls.Add(this.txtCodigo);
             this.gbDatos.Controls.Add(this.lblNombres);
@@ -199,9 +214,11 @@
             this.gbDatos.Controls.Add(this.cmbArea);
             this.gbDatos.Controls.Add(this.lblTurno);
             this.gbDatos.Controls.Add(this.cmbTurno);
-            this.gbDatos.Location = new System.Drawing.Point(7, 70);
+            this.gbDatos.Location = new System.Drawing.Point(9, 86);
+            this.gbDatos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.gbDatos.Name = "gbDatos";
-            this.gbDatos.Size = new System.Drawing.Size(1188, 150);
+            this.gbDatos.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.gbDatos.Size = new System.Drawing.Size(1584, 185);
             this.gbDatos.TabIndex = 18;
             this.gbDatos.TabStop = false;
             this.gbDatos.Text = "DATOS DEL PERSONAL";
@@ -209,90 +226,101 @@
             // lblCodigo
             // 
             this.lblCodigo.AutoSize = true;
-            this.lblCodigo.Location = new System.Drawing.Point(15, 33);
+            this.lblCodigo.Location = new System.Drawing.Point(20, 41);
+            this.lblCodigo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCodigo.Name = "lblCodigo";
-            this.lblCodigo.Size = new System.Drawing.Size(43, 13);
+            this.lblCodigo.Size = new System.Drawing.Size(54, 16);
             this.lblCodigo.TabIndex = 0;
             this.lblCodigo.Text = "Codigo:";
             // 
             // txtCodigo
             // 
-            this.txtCodigo.Location = new System.Drawing.Point(100, 30);
+            this.txtCodigo.Location = new System.Drawing.Point(133, 37);
+            this.txtCodigo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtCodigo.Name = "txtCodigo";
-            this.txtCodigo.Size = new System.Drawing.Size(267, 20);
+            this.txtCodigo.Size = new System.Drawing.Size(355, 22);
             this.txtCodigo.TabIndex = 1;
             // 
             // lblNombres
             // 
             this.lblNombres.AutoSize = true;
-            this.lblNombres.Location = new System.Drawing.Point(15, 69);
+            this.lblNombres.Location = new System.Drawing.Point(20, 85);
+            this.lblNombres.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblNombres.Name = "lblNombres";
-            this.lblNombres.Size = new System.Drawing.Size(52, 13);
+            this.lblNombres.Size = new System.Drawing.Size(66, 16);
             this.lblNombres.TabIndex = 2;
             this.lblNombres.Text = "Nombres:";
             // 
             // txtNombres
             // 
-            this.txtNombres.Location = new System.Drawing.Point(100, 66);
+            this.txtNombres.Location = new System.Drawing.Point(133, 81);
+            this.txtNombres.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtNombres.Name = "txtNombres";
-            this.txtNombres.Size = new System.Drawing.Size(267, 20);
+            this.txtNombres.Size = new System.Drawing.Size(355, 22);
             this.txtNombres.TabIndex = 3;
             // 
             // lblApellidos
             // 
             this.lblApellidos.AutoSize = true;
-            this.lblApellidos.Location = new System.Drawing.Point(15, 105);
+            this.lblApellidos.Location = new System.Drawing.Point(20, 129);
+            this.lblApellidos.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblApellidos.Name = "lblApellidos";
-            this.lblApellidos.Size = new System.Drawing.Size(52, 13);
+            this.lblApellidos.Size = new System.Drawing.Size(67, 16);
             this.lblApellidos.TabIndex = 4;
             this.lblApellidos.Text = "Apellidos:";
             // 
             // txtApellidos
             // 
-            this.txtApellidos.Location = new System.Drawing.Point(100, 102);
+            this.txtApellidos.Location = new System.Drawing.Point(133, 126);
+            this.txtApellidos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtApellidos.Name = "txtApellidos";
-            this.txtApellidos.Size = new System.Drawing.Size(267, 20);
+            this.txtApellidos.Size = new System.Drawing.Size(355, 22);
             this.txtApellidos.TabIndex = 5;
             // 
             // lblUsuario
             // 
             this.lblUsuario.AutoSize = true;
-            this.lblUsuario.Location = new System.Drawing.Point(415, 36);
+            this.lblUsuario.Location = new System.Drawing.Point(547, 82);
+            this.lblUsuario.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(46, 13);
+            this.lblUsuario.Size = new System.Drawing.Size(57, 16);
             this.lblUsuario.TabIndex = 6;
             this.lblUsuario.Text = "Usuario:";
             // 
             // txtUsuario
             // 
-            this.txtUsuario.Location = new System.Drawing.Point(505, 33);
+            this.txtUsuario.Location = new System.Drawing.Point(667, 79);
+            this.txtUsuario.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtUsuario.Name = "txtUsuario";
-            this.txtUsuario.Size = new System.Drawing.Size(267, 20);
+            this.txtUsuario.Size = new System.Drawing.Size(355, 22);
             this.txtUsuario.TabIndex = 7;
             // 
             // lblClave
             // 
             this.lblClave.AutoSize = true;
-            this.lblClave.Location = new System.Drawing.Point(415, 72);
+            this.lblClave.Location = new System.Drawing.Point(547, 127);
+            this.lblClave.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblClave.Name = "lblClave";
-            this.lblClave.Size = new System.Drawing.Size(64, 13);
+            this.lblClave.Size = new System.Drawing.Size(79, 16);
             this.lblClave.TabIndex = 8;
             this.lblClave.Text = "Contraseña:";
             // 
             // txtClave
             // 
-            this.txtClave.Location = new System.Drawing.Point(505, 69);
+            this.txtClave.Location = new System.Drawing.Point(667, 123);
+            this.txtClave.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtClave.Name = "txtClave";
-            this.txtClave.Size = new System.Drawing.Size(267, 20);
+            this.txtClave.Size = new System.Drawing.Size(355, 22);
             this.txtClave.TabIndex = 9;
             this.txtClave.UseSystemPasswordChar = true;
             // 
             // lblRol
             // 
             this.lblRol.AutoSize = true;
-            this.lblRol.Location = new System.Drawing.Point(415, 108);
+            this.lblRol.Location = new System.Drawing.Point(1120, 41);
+            this.lblRol.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblRol.Name = "lblRol";
-            this.lblRol.Size = new System.Drawing.Size(26, 13);
+            this.lblRol.Size = new System.Drawing.Size(31, 16);
             this.lblRol.TabIndex = 10;
             this.lblRol.Text = "Rol:";
             // 
@@ -300,17 +328,19 @@
             // 
             this.cmbRol.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbRol.FormattingEnabled = true;
-            this.cmbRol.Location = new System.Drawing.Point(505, 105);
+            this.cmbRol.Location = new System.Drawing.Point(1189, 37);
+            this.cmbRol.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbRol.Name = "cmbRol";
-            this.cmbRol.Size = new System.Drawing.Size(267, 21);
+            this.cmbRol.Size = new System.Drawing.Size(348, 24);
             this.cmbRol.TabIndex = 11;
             // 
             // lblArea
             // 
             this.lblArea.AutoSize = true;
-            this.lblArea.Location = new System.Drawing.Point(834, 39);
+            this.lblArea.Location = new System.Drawing.Point(1120, 85);
+            this.lblArea.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblArea.Name = "lblArea";
-            this.lblArea.Size = new System.Drawing.Size(32, 13);
+            this.lblArea.Size = new System.Drawing.Size(39, 16);
             this.lblArea.TabIndex = 12;
             this.lblArea.Text = "Área:";
             // 
@@ -318,17 +348,19 @@
             // 
             this.cmbArea.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbArea.FormattingEnabled = true;
-            this.cmbArea.Location = new System.Drawing.Point(904, 36);
+            this.cmbArea.Location = new System.Drawing.Point(1189, 79);
+            this.cmbArea.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbArea.Name = "cmbArea";
-            this.cmbArea.Size = new System.Drawing.Size(262, 21);
+            this.cmbArea.Size = new System.Drawing.Size(348, 24);
             this.cmbArea.TabIndex = 13;
             // 
             // lblTurno
             // 
             this.lblTurno.AutoSize = true;
-            this.lblTurno.Location = new System.Drawing.Point(834, 75);
+            this.lblTurno.Location = new System.Drawing.Point(1120, 127);
+            this.lblTurno.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTurno.Name = "lblTurno";
-            this.lblTurno.Size = new System.Drawing.Size(38, 13);
+            this.lblTurno.Size = new System.Drawing.Size(45, 16);
             this.lblTurno.TabIndex = 14;
             this.lblTurno.Text = "Turno:";
             // 
@@ -336,9 +368,10 @@
             // 
             this.cmbTurno.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbTurno.FormattingEnabled = true;
-            this.cmbTurno.Location = new System.Drawing.Point(904, 72);
+            this.cmbTurno.Location = new System.Drawing.Point(1189, 121);
+            this.cmbTurno.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbTurno.Name = "cmbTurno";
-            this.cmbTurno.Size = new System.Drawing.Size(262, 21);
+            this.cmbTurno.Size = new System.Drawing.Size(348, 24);
             this.cmbTurno.TabIndex = 15;
             // 
             // btnRegistrar
@@ -348,9 +381,10 @@
             this.btnRegistrar.FlatAppearance.BorderSize = 0;
             this.btnRegistrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRegistrar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnRegistrar.Location = new System.Drawing.Point(7, 232);
+            this.btnRegistrar.Location = new System.Drawing.Point(9, 286);
+            this.btnRegistrar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnRegistrar.Name = "btnRegistrar";
-            this.btnRegistrar.Size = new System.Drawing.Size(155, 32);
+            this.btnRegistrar.Size = new System.Drawing.Size(207, 39);
             this.btnRegistrar.TabIndex = 19;
             this.btnRegistrar.Text = "Registrar";
             this.btnRegistrar.UseVisualStyleBackColor = false;
@@ -363,9 +397,10 @@
             this.btnModificar.FlatAppearance.BorderSize = 0;
             this.btnModificar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnModificar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnModificar.Location = new System.Drawing.Point(168, 232);
+            this.btnModificar.Location = new System.Drawing.Point(224, 286);
+            this.btnModificar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnModificar.Name = "btnModificar";
-            this.btnModificar.Size = new System.Drawing.Size(151, 32);
+            this.btnModificar.Size = new System.Drawing.Size(201, 39);
             this.btnModificar.TabIndex = 20;
             this.btnModificar.Text = "Modificar";
             this.btnModificar.UseVisualStyleBackColor = false;
@@ -378,9 +413,10 @@
             this.btnDesactivar.FlatAppearance.BorderSize = 0;
             this.btnDesactivar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDesactivar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnDesactivar.Location = new System.Drawing.Point(325, 232);
+            this.btnDesactivar.Location = new System.Drawing.Point(433, 286);
+            this.btnDesactivar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnDesactivar.Name = "btnDesactivar";
-            this.btnDesactivar.Size = new System.Drawing.Size(123, 32);
+            this.btnDesactivar.Size = new System.Drawing.Size(164, 39);
             this.btnDesactivar.TabIndex = 21;
             this.btnDesactivar.Text = "Desactivar";
             this.btnDesactivar.UseVisualStyleBackColor = false;
@@ -393,9 +429,10 @@
             this.btnLimpiar.FlatAppearance.BorderSize = 0;
             this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLimpiar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnLimpiar.Location = new System.Drawing.Point(583, 232);
+            this.btnLimpiar.Location = new System.Drawing.Point(777, 286);
+            this.btnLimpiar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnLimpiar.Name = "btnLimpiar";
-            this.btnLimpiar.Size = new System.Drawing.Size(86, 32);
+            this.btnLimpiar.Size = new System.Drawing.Size(115, 39);
             this.btnLimpiar.TabIndex = 22;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = false;
@@ -404,17 +441,19 @@
             // lblBuscar
             // 
             this.lblBuscar.AutoSize = true;
-            this.lblBuscar.Location = new System.Drawing.Point(4, 285);
+            this.lblBuscar.Location = new System.Drawing.Point(5, 351);
+            this.lblBuscar.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblBuscar.Name = "lblBuscar";
-            this.lblBuscar.Size = new System.Drawing.Size(84, 13);
+            this.lblBuscar.Size = new System.Drawing.Size(105, 16);
             this.lblBuscar.TabIndex = 23;
             this.lblBuscar.Text = "Buscar (código):";
             // 
             // txtBuscar
             // 
-            this.txtBuscar.Location = new System.Drawing.Point(112, 282);
+            this.txtBuscar.Location = new System.Drawing.Point(149, 347);
+            this.txtBuscar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Size = new System.Drawing.Size(297, 20);
+            this.txtBuscar.Size = new System.Drawing.Size(395, 22);
             this.txtBuscar.TabIndex = 24;
             // 
             // btnBuscar
@@ -424,9 +463,10 @@
             this.btnBuscar.FlatAppearance.BorderSize = 0;
             this.btnBuscar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBuscar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnBuscar.Location = new System.Drawing.Point(425, 277);
+            this.btnBuscar.Location = new System.Drawing.Point(567, 341);
+            this.btnBuscar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnBuscar.Name = "btnBuscar";
-            this.btnBuscar.Size = new System.Drawing.Size(106, 32);
+            this.btnBuscar.Size = new System.Drawing.Size(141, 39);
             this.btnBuscar.TabIndex = 25;
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.UseVisualStyleBackColor = false;
@@ -439,9 +479,10 @@
             this.btnVerTodos.FlatAppearance.BorderSize = 0;
             this.btnVerTodos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVerTodos.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnVerTodos.Location = new System.Drawing.Point(549, 276);
+            this.btnVerTodos.Location = new System.Drawing.Point(732, 340);
+            this.btnVerTodos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnVerTodos.Name = "btnVerTodos";
-            this.btnVerTodos.Size = new System.Drawing.Size(120, 32);
+            this.btnVerTodos.Size = new System.Drawing.Size(160, 39);
             this.btnVerTodos.TabIndex = 26;
             this.btnVerTodos.Text = "Ver todos";
             this.btnVerTodos.UseVisualStyleBackColor = false;
@@ -452,38 +493,39 @@
             this.grid.AllowUserToAddRows = false;
             this.grid.AllowUserToDeleteRows = false;
             this.grid.AllowUserToResizeRows = false;
-            dataGridViewCellStyle10.BackColor = System.Drawing.Color.White;
-            this.grid.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            this.grid.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.grid.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.grid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.grid.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle11.BackColor = System.Drawing.SystemColors.HotTrack;
-            dataGridViewCellStyle11.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle11.SelectionBackColor = System.Drawing.SystemColors.GrayText;
-            dataGridViewCellStyle11.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.grid.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.HotTrack;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.GrayText;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.grid.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.grid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(37)))), ((int)(((byte)(41)))));
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.SystemColors.GradientActiveCaption;
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.grid.DefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(37)))), ((int)(((byte)(41)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.GradientActiveCaption;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.grid.DefaultCellStyle = dataGridViewCellStyle3;
             this.grid.EnableHeadersVisualStyles = false;
             this.grid.GridColor = System.Drawing.SystemColors.ButtonShadow;
-            this.grid.Location = new System.Drawing.Point(7, 325);
+            this.grid.Location = new System.Drawing.Point(9, 400);
+            this.grid.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.grid.MultiSelect = false;
             this.grid.Name = "grid";
             this.grid.ReadOnly = true;
             this.grid.RowHeadersVisible = false;
             this.grid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.grid.Size = new System.Drawing.Size(1188, 349);
+            this.grid.Size = new System.Drawing.Size(1584, 430);
             this.grid.TabIndex = 27;
             this.grid.SelectionChanged += new System.EventHandler(this.grid_SelectionChanged);
             // 
@@ -494,9 +536,10 @@
             this.btnActivar.FlatAppearance.BorderSize = 0;
             this.btnActivar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnActivar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnActivar.Location = new System.Drawing.Point(454, 231);
+            this.btnActivar.Location = new System.Drawing.Point(605, 284);
+            this.btnActivar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnActivar.Name = "btnActivar";
-            this.btnActivar.Size = new System.Drawing.Size(123, 32);
+            this.btnActivar.Size = new System.Drawing.Size(164, 39);
             this.btnActivar.TabIndex = 30;
             this.btnActivar.Text = "Activar";
             this.btnActivar.UseVisualStyleBackColor = false;
@@ -509,9 +552,10 @@
             this.btnVerTodo.FlatAppearance.BorderSize = 0;
             this.btnVerTodo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVerTodo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnVerTodo.Location = new System.Drawing.Point(7, 680);
+            this.btnVerTodo.Location = new System.Drawing.Point(9, 837);
+            this.btnVerTodo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnVerTodo.Name = "btnVerTodo";
-            this.btnVerTodo.Size = new System.Drawing.Size(157, 21);
+            this.btnVerTodo.Size = new System.Drawing.Size(209, 26);
             this.btnVerTodo.TabIndex = 35;
             this.btnVerTodo.Text = "VER TODOS";
             this.btnVerTodo.UseVisualStyleBackColor = false;
@@ -524,9 +568,10 @@
             this.btnDesactivados.FlatAppearance.BorderSize = 0;
             this.btnDesactivados.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDesactivados.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnDesactivados.Location = new System.Drawing.Point(876, 680);
+            this.btnDesactivados.Location = new System.Drawing.Point(1168, 837);
+            this.btnDesactivados.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnDesactivados.Name = "btnDesactivados";
-            this.btnDesactivados.Size = new System.Drawing.Size(157, 21);
+            this.btnDesactivados.Size = new System.Drawing.Size(209, 26);
             this.btnDesactivados.TabIndex = 34;
             this.btnDesactivados.Text = "DESACTIVADOS";
             this.btnDesactivados.UseVisualStyleBackColor = false;
@@ -539,19 +584,38 @@
             this.btnActivos.FlatAppearance.BorderSize = 0;
             this.btnActivos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnActivos.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnActivos.Location = new System.Drawing.Point(1039, 680);
+            this.btnActivos.Location = new System.Drawing.Point(1385, 837);
+            this.btnActivos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnActivos.Name = "btnActivos";
-            this.btnActivos.Size = new System.Drawing.Size(157, 21);
+            this.btnActivos.Size = new System.Drawing.Size(209, 26);
             this.btnActivos.TabIndex = 33;
             this.btnActivos.Text = "ACTIVOS";
             this.btnActivos.UseVisualStyleBackColor = false;
             this.btnActivos.Click += new System.EventHandler(this.btnActivos_Click);
             // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(547, 41);
+            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(33, 16);
+            this.label6.TabIndex = 16;
+            this.label6.Text = "Dni: ";
+            // 
+            // tbDni
+            // 
+            this.tbDni.Location = new System.Drawing.Point(667, 37);
+            this.tbDni.Margin = new System.Windows.Forms.Padding(4);
+            this.tbDni.Name = "tbDni";
+            this.tbDni.Size = new System.Drawing.Size(355, 22);
+            this.tbDni.TabIndex = 17;
+            // 
             // FormPersonal
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1206, 729);
+            this.ClientSize = new System.Drawing.Size(1608, 897);
             this.Controls.Add(this.btnVerTodo);
             this.Controls.Add(this.btnDesactivados);
             this.Controls.Add(this.btnActivos);
@@ -568,6 +632,7 @@
             this.Controls.Add(this.btnBuscar);
             this.Controls.Add(this.btnVerTodos);
             this.Controls.Add(this.grid);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "FormPersonal";
             this.Text = "FormPersonal";
             this.groupBox1.ResumeLayout(false);
@@ -622,5 +687,7 @@
         private System.Windows.Forms.Button btnVerTodo;
         private System.Windows.Forms.Button btnDesactivados;
         private System.Windows.Forms.Button btnActivos;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.TextBox tbDni;
     }
 }

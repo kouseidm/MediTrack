@@ -55,9 +55,10 @@
             this.label1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.label1.Font = new System.Drawing.Font("Nirmala UI", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label1.Location = new System.Drawing.Point(182, 16);
+            this.label1.Location = new System.Drawing.Point(243, 20);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(464, 50);
+            this.label1.Size = new System.Drawing.Size(593, 62);
             this.label1.TabIndex = 20;
             this.label1.Text = "PROGRAMAR JORNADAS";
             // 
@@ -72,9 +73,11 @@
             this.gbProgramacion.Controls.Add(this.dtpFecha);
             this.gbProgramacion.Controls.Add(this.btnProgramar);
             this.gbProgramacion.Controls.Add(this.btnMasivo);
-            this.gbProgramacion.Location = new System.Drawing.Point(25, 77);
+            this.gbProgramacion.Location = new System.Drawing.Point(33, 95);
+            this.gbProgramacion.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.gbProgramacion.Name = "gbProgramacion";
-            this.gbProgramacion.Size = new System.Drawing.Size(810, 167);
+            this.gbProgramacion.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.gbProgramacion.Size = new System.Drawing.Size(1080, 206);
             this.gbProgramacion.TabIndex = 18;
             this.gbProgramacion.TabStop = false;
             this.gbProgramacion.Text = "Programación";
@@ -82,9 +85,10 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(15, 71);
+            this.label2.Location = new System.Drawing.Point(20, 87);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(32, 13);
+            this.label2.Size = new System.Drawing.Size(39, 16);
             this.label2.TabIndex = 7;
             this.label2.Text = "Area:";
             // 
@@ -92,35 +96,38 @@
             // 
             this.cmbArea.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbArea.FormattingEnabled = true;
-            this.cmbArea.Location = new System.Drawing.Point(100, 68);
+            this.cmbArea.Location = new System.Drawing.Point(133, 84);
+            this.cmbArea.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbArea.Name = "cmbArea";
-            this.cmbArea.Size = new System.Drawing.Size(424, 21);
+            this.cmbArea.Size = new System.Drawing.Size(564, 24);
             this.cmbArea.TabIndex = 8;
             // 
             // lblPersonal
             // 
             this.lblPersonal.AutoSize = true;
-            this.lblPersonal.Location = new System.Drawing.Point(15, 33);
+            this.lblPersonal.Location = new System.Drawing.Point(20, 41);
+            this.lblPersonal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPersonal.Name = "lblPersonal";
-            this.lblPersonal.Size = new System.Drawing.Size(61, 13);
+            this.lblPersonal.Size = new System.Drawing.Size(78, 16);
             this.lblPersonal.TabIndex = 0;
             this.lblPersonal.Text = "Trabajador:";
             // 
             // cmbPersonal
             // 
-            this.cmbPersonal.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbPersonal.FormattingEnabled = true;
-            this.cmbPersonal.Location = new System.Drawing.Point(100, 30);
+            this.cmbPersonal.Location = new System.Drawing.Point(133, 37);
+            this.cmbPersonal.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbPersonal.Name = "cmbPersonal";
-            this.cmbPersonal.Size = new System.Drawing.Size(424, 21);
+            this.cmbPersonal.Size = new System.Drawing.Size(564, 24);
             this.cmbPersonal.TabIndex = 1;
             // 
             // lblFecha
             // 
             this.lblFecha.AutoSize = true;
-            this.lblFecha.Location = new System.Drawing.Point(616, 30);
+            this.lblFecha.Location = new System.Drawing.Point(821, 37);
+            this.lblFecha.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblFecha.Name = "lblFecha";
-            this.lblFecha.Size = new System.Drawing.Size(40, 13);
+            this.lblFecha.Size = new System.Drawing.Size(48, 16);
             this.lblFecha.TabIndex = 2;
             this.lblFecha.Text = "Fecha:";
             // 
@@ -132,9 +139,10 @@
             this.btnVerJornadas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVerJornadas.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnVerJornadas.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnVerJornadas.Location = new System.Drawing.Point(554, 112);
+            this.btnVerJornadas.Location = new System.Drawing.Point(739, 138);
+            this.btnVerJornadas.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnVerJornadas.Name = "btnVerJornadas";
-            this.btnVerJornadas.Size = new System.Drawing.Size(235, 32);
+            this.btnVerJornadas.Size = new System.Drawing.Size(313, 39);
             this.btnVerJornadas.TabIndex = 6;
             this.btnVerJornadas.Text = "Ver jornadas";
             this.btnVerJornadas.UseVisualStyleBackColor = false;
@@ -143,9 +151,10 @@
             // dtpFecha
             // 
             this.dtpFecha.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpFecha.Location = new System.Drawing.Point(671, 27);
+            this.dtpFecha.Location = new System.Drawing.Point(895, 33);
+            this.dtpFecha.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.dtpFecha.Name = "dtpFecha";
-            this.dtpFecha.Size = new System.Drawing.Size(118, 20);
+            this.dtpFecha.Size = new System.Drawing.Size(156, 22);
             this.dtpFecha.TabIndex = 3;
             // 
             // btnProgramar
@@ -155,9 +164,10 @@
             this.btnProgramar.FlatAppearance.BorderSize = 0;
             this.btnProgramar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnProgramar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnProgramar.Location = new System.Drawing.Point(18, 112);
+            this.btnProgramar.Location = new System.Drawing.Point(24, 138);
+            this.btnProgramar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnProgramar.Name = "btnProgramar";
-            this.btnProgramar.Size = new System.Drawing.Size(235, 32);
+            this.btnProgramar.Size = new System.Drawing.Size(313, 39);
             this.btnProgramar.TabIndex = 4;
             this.btnProgramar.Text = "Programar jornada";
             this.btnProgramar.UseVisualStyleBackColor = false;
@@ -170,9 +180,10 @@
             this.btnMasivo.FlatAppearance.BorderSize = 0;
             this.btnMasivo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnMasivo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnMasivo.Location = new System.Drawing.Point(289, 112);
+            this.btnMasivo.Location = new System.Drawing.Point(385, 138);
+            this.btnMasivo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnMasivo.Name = "btnMasivo";
-            this.btnMasivo.Size = new System.Drawing.Size(235, 32);
+            this.btnMasivo.Size = new System.Drawing.Size(313, 39);
             this.btnMasivo.TabIndex = 5;
             this.btnMasivo.Text = "Programar a todos";
             this.btnMasivo.UseVisualStyleBackColor = false;
@@ -208,13 +219,15 @@
             this.grid.DefaultCellStyle = dataGridViewCellStyle3;
             this.grid.EnableHeadersVisualStyles = false;
             this.grid.GridColor = System.Drawing.SystemColors.ButtonShadow;
-            this.grid.Location = new System.Drawing.Point(25, 250);
+            this.grid.Location = new System.Drawing.Point(33, 308);
+            this.grid.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.grid.MultiSelect = false;
             this.grid.Name = "grid";
             this.grid.ReadOnly = true;
             this.grid.RowHeadersVisible = false;
+            this.grid.RowHeadersWidth = 51;
             this.grid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.grid.Size = new System.Drawing.Size(810, 369);
+            this.grid.Size = new System.Drawing.Size(1080, 454);
             this.grid.TabIndex = 19;
             // 
             // btnVerTodo
@@ -224,9 +237,10 @@
             this.btnVerTodo.FlatAppearance.BorderSize = 0;
             this.btnVerTodo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVerTodo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnVerTodo.Location = new System.Drawing.Point(-357, 625);
+            this.btnVerTodo.Location = new System.Drawing.Point(-476, 769);
+            this.btnVerTodo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnVerTodo.Name = "btnVerTodo";
-            this.btnVerTodo.Size = new System.Drawing.Size(157, 21);
+            this.btnVerTodo.Size = new System.Drawing.Size(209, 26);
             this.btnVerTodo.TabIndex = 38;
             this.btnVerTodo.Text = "VER TODOS";
             this.btnVerTodo.UseVisualStyleBackColor = false;
@@ -238,9 +252,10 @@
             this.btnVerTodos.FlatAppearance.BorderSize = 0;
             this.btnVerTodos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVerTodos.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.btnVerTodos.Location = new System.Drawing.Point(675, 625);
+            this.btnVerTodos.Location = new System.Drawing.Point(900, 769);
+            this.btnVerTodos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnVerTodos.Name = "btnVerTodos";
-            this.btnVerTodos.Size = new System.Drawing.Size(157, 21);
+            this.btnVerTodos.Size = new System.Drawing.Size(209, 26);
             this.btnVerTodos.TabIndex = 36;
             this.btnVerTodos.Text = "VER TODOS";
             this.btnVerTodos.UseVisualStyleBackColor = false;
@@ -248,14 +263,15 @@
             // 
             // FormJornada
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(852, 666);
+            this.ClientSize = new System.Drawing.Size(1136, 820);
             this.Controls.Add(this.btnVerTodo);
             this.Controls.Add(this.btnVerTodos);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.gbProgramacion);
             this.Controls.Add(this.grid);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "FormJornada";
             this.Text = "FormJornada";
             this.gbProgramacion.ResumeLayout(false);
